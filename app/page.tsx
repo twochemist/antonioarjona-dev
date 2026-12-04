@@ -18,7 +18,7 @@ export default function Home() {
           <p className="mt-6 max-w-2xl text-lg leading-8 text-ink/65 dark:text-white/65">
             I’m Antonio, based in Germany. I build web tools and explore how
             sensors, electronics and software can work together. Lately, that’s
-            meant building a supplier risk dashboard and designing a CAN sensor node.
+            meant building a supplier risk dashboard and designing a modular wall light.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link className="rounded-full bg-ink px-5 py-3 text-sm font-black text-white transition hover:bg-clay dark:bg-white dark:text-ink dark:hover:bg-clay dark:hover:text-white" href="/projects">
